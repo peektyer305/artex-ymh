@@ -25,7 +25,7 @@ AI 自律型ペネトレーションテスト基盤 · 二次開発版（Go バ�
 | **武器庫とデプロイチェーン** | 17 項目の外部ツールのバージョン固定リスト（`packaging/tools-manifest.json`、起動時に sha256 を自己検査）、`artex doctor` によるデプロイ事前チェック、systemd unit |
 | **安定性** | タスク deadline のフリーズ検知（ホストのスリープでタスクを消費しない）、LLM 呼び出しのハードウォールクロック、セッションの生存確認と起動時のクリーンアップ |
 
-二次開発の詳細は [docs/architecture/fork-differences.md](docs/architecture/fork-differences.md)、分散化への進化の評価は [docs/roadmap/future.md](docs/roadmap/future.md) を参照してください。
+二次開発の詳細は [docs/architecture/fork-differences.md](docs/architecture/fork-differences.md) を参照してください。
 
 ---
 
@@ -153,7 +153,6 @@ ARTEX は **LLM マルチ agent 駆動の自律型ペネトレーションテス
 | ドキュメント | 内容 |
 | --- | --- |
 | [fork-differences.md](docs/architecture/fork-differences.md) | 二次開発の完全な説明（アップストリームとの関係、追加能力の一覧、検証状況） |
-| [future.md](docs/roadmap/future.md) | 分散化への改修の全面的な評価（server の頭脳 + リモート node 実行） |
 | [honeypot-detection.md](docs/architecture/honeypot-detection.md) | ハニーポット識別モジュールの調査と設計（対 AI エージェントハニーポットを含む） |
 | [intranet-pivot.md](docs/architecture/intranet-pivot.md) | 内部ネットワーク作戦サブシステムの設計 |
 | [chains-integration.md](docs/architecture/chains-integration.md) | chains のシナリオ化有効化の設計 |
